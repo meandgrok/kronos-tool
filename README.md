@@ -51,7 +51,7 @@ KRONOS is a Pocket ROM. Inside a Pocket ROM collection it opens in the [ROM DECK
 
 ## Companion quizlets (planned)
 
-KRONOS is planned to pair with [kronos-quizlets-tool](https://github.com/meandgrok/kronos-quizlets-tool), two gentle timed check-ins:
+KRONOS is planned to pair with `kronos-quizlets-tool`, two gentle timed check-ins:
 
 - **Mom** checks how you are doing, and whether you have eaten or taken care of yourself.
 - **Dad** reminds you what you are supposed to be doing and asks what you are doing right now.

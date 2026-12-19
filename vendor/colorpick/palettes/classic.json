@@ -1,0 +1,92 @@
+{
+  "schema": "dcc-colorpick-palette.v1",
+  "id": "classic",
+  "name": "Classic",
+  "description": "An original printer-and-ink set: strong primaries and a few workhorse secondaries.",
+  "colors": [
+    {
+      "name": "Ink black",
+      "hex": "#141210",
+      "tags": [
+        "classic"
+      ]
+    },
+    {
+      "name": "Paper",
+      "hex": "#f6f1e6",
+      "tags": [
+        "classic"
+      ]
+    },
+    {
+      "name": "Cadmium red",
+      "hex": "#c41c1c",
+      "tags": [
+        "classic"
+      ]
+    },
+    {
+      "name": "Lake red",
+      "hex": "#8e1024",
+      "tags": [
+        "classic"
+      ]
+    },
+    {
+      "name": "Goldenrod",
+      "hex": "#e0a01a",
+      "tags": [
+        "classic"
+      ]
+    },
+    {
+      "name": "Leaf",
+      "hex": "#2e7a32",
+      "tags": [
+        "classic"
+      ]
+    },
+    {
+      "name": "Forest",
+      "hex": "#1a4c28",
+      "tags": [
+        "classic"
+      ]
+    },
+    {
+      "name": "Cobalt",
+      "hex": "#2040b0",
+      "tags": [
+        "classic"
+      ]
+    },
+    {
+      "name": "Sky",
+      "hex": "#3a88c8",
+      "tags": [
+        "classic"
+      ]
+    },
+    {
+      "name": "Violet",
+      "hex": "#5a28a0",
+      "tags": [
+        "classic"
+      ]
+    },
+    {
+      "name": "Rust",
+      "hex": "#b44a18",
+      "tags": [
+        "classic"
+      ]
+    },
+    {
+      "name": "Mustard",
+      "hex": "#c8a02a",
+      "tags": [
+        "classic"
+      ]
+    }
+  ]
+}

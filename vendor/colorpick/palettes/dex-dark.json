@@ -1,0 +1,131 @@
+{
+  "schema": "dcc-colorpick-palette.v1",
+  "id": "dex-dark",
+  "name": "DEX Dark",
+  "description": "Colors from the DEX_DARK skin tokens (original DEX palette).",
+  "colors": [
+    {
+      "name": "Paper",
+      "hex": "#12151e",
+      "tags": [
+        "dex",
+        "bg"
+      ]
+    },
+    {
+      "name": "Paper deep",
+      "hex": "#1a1e2a",
+      "tags": [
+        "dex",
+        "bg"
+      ]
+    },
+    {
+      "name": "Well",
+      "hex": "#0e1016",
+      "tags": [
+        "dex",
+        "bg"
+      ]
+    },
+    {
+      "name": "Panel",
+      "hex": "#12151e",
+      "tags": [
+        "dex"
+      ]
+    },
+    {
+      "name": "Panel hi",
+      "hex": "#1c2030",
+      "tags": [
+        "dex"
+      ]
+    },
+    {
+      "name": "Ink",
+      "hex": "#e4e8f0",
+      "tags": [
+        "dex",
+        "ink"
+      ]
+    },
+    {
+      "name": "Mute",
+      "hex": "#8b93a7",
+      "tags": [
+        "dex",
+        "ink"
+      ]
+    },
+    {
+      "name": "Mute hi",
+      "hex": "#9aa3b8",
+      "tags": [
+        "dex",
+        "ink"
+      ]
+    },
+    {
+      "name": "Caption",
+      "hex": "#0a0c12",
+      "tags": [
+        "dex",
+        "chrome"
+      ]
+    },
+    {
+      "name": "Caption ink",
+      "hex": "#d8dee8",
+      "tags": [
+        "dex",
+        "chrome"
+      ]
+    },
+    {
+      "name": "Accent",
+      "hex": "#6a8cff",
+      "tags": [
+        "dex",
+        "accent"
+      ]
+    },
+    {
+      "name": "Accent hi",
+      "hex": "#a070ff",
+      "tags": [
+        "dex",
+        "accent"
+      ]
+    },
+    {
+      "name": "Accent lo",
+      "hex": "#4a6ad4",
+      "tags": [
+        "dex",
+        "accent"
+      ]
+    },
+    {
+      "name": "Warm",
+      "hex": "#6bbf7a",
+      "tags": [
+        "dex"
+      ]
+    },
+    {
+      "name": "Bad",
+      "hex": "#e07a7a",
+      "tags": [
+        "dex"
+      ]
+    },
+    {
+      "name": "Close",
+      "hex": "#c42b1c",
+      "tags": [
+        "dex"
+      ]
+    }
+  ]
+}

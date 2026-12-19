@@ -1,0 +1,92 @@
+{
+  "schema": "dcc-colorpick-palette.v1",
+  "id": "earth",
+  "name": "Earth",
+  "description": "Original pigment-inspired earth tones (ochre, umber, moss, clay). Not a branded set.",
+  "colors": [
+    {
+      "name": "Raw umber",
+      "hex": "#4a3424",
+      "tags": [
+        "earth"
+      ]
+    },
+    {
+      "name": "Burnt umber",
+      "hex": "#6a3c24",
+      "tags": [
+        "earth"
+      ]
+    },
+    {
+      "name": "Ochre",
+      "hex": "#c48a28",
+      "tags": [
+        "earth"
+      ]
+    },
+    {
+      "name": "Clay",
+      "hex": "#b06840",
+      "tags": [
+        "earth"
+      ]
+    },
+    {
+      "name": "Terracotta",
+      "hex": "#c45c38",
+      "tags": [
+        "earth"
+      ]
+    },
+    {
+      "name": "Sand",
+      "hex": "#e0c492",
+      "tags": [
+        "earth"
+      ]
+    },
+    {
+      "name": "Parchment",
+      "hex": "#ece0c8",
+      "tags": [
+        "earth"
+      ]
+    },
+    {
+      "name": "Olive drab",
+      "hex": "#5a5c30",
+      "tags": [
+        "earth"
+      ]
+    },
+    {
+      "name": "Moss",
+      "hex": "#4a6a3c",
+      "tags": [
+        "earth"
+      ]
+    },
+    {
+      "name": "Pine",
+      "hex": "#2c4a34",
+      "tags": [
+        "earth"
+      ]
+    },
+    {
+      "name": "Slate",
+      "hex": "#4a5458",
+      "tags": [
+        "earth"
+      ]
+    },
+    {
+      "name": "Iron",
+      "hex": "#3a3434",
+      "tags": [
+        "earth"
+      ]
+    }
+  ]
+}

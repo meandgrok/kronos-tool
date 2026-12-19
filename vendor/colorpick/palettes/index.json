@@ -1,0 +1,50 @@
+{
+  "schema": "dcc-colorpick-index.v1",
+  "palettes": [
+    {
+      "id": "dex-dark",
+      "name": "DEX Dark",
+      "file": "dex-dark.json"
+    },
+    {
+      "id": "dex-light",
+      "name": "DEX Light",
+      "file": "dex-light.json"
+    },
+    {
+      "id": "basics",
+      "name": "Basics",
+      "file": "basics.json"
+    },
+    {
+      "id": "grays",
+      "name": "Grays",
+      "file": "grays.json"
+    },
+    {
+      "id": "classic",
+      "name": "Classic",
+      "file": "classic.json"
+    },
+    {
+      "id": "retro",
+      "name": "Retro",
+      "file": "retro.json"
+    },
+    {
+      "id": "pastel",
+      "name": "Pastel",
+      "file": "pastel.json"
+    },
+    {
+      "id": "earth",
+      "name": "Earth",
+      "file": "earth.json"
+    },
+    {
+      "id": "studio",
+      "name": "Studio",
+      "file": "studio.json"
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "schema": "dcc-colorpick-palette.v1",
+  "id": "pastel",
+  "name": "Pastel",
+  "description": "Original soft tints for washes, chips, and light surfaces.",
+  "colors": [
+    {
+      "name": "Petal",
+      "hex": "#f4c8d4",
+      "tags": [
+        "pastel"
+      ]
+    },
+    {
+      "name": "Peach",
+      "hex": "#f6d0b4",
+      "tags": [
+        "pastel"
+      ]
+    },
+    {
+      "name": "Butter",
+      "hex": "#f4e6b0",
+      "tags": [
+        "pastel"
+      ]
+    },
+    {
+      "name": "Mint",
+      "hex": "#c8e8d0",
+      "tags": [
+        "pastel"
+      ]
+    },
+    {
+      "name": "Sea glass",
+      "hex": "#b8e0dc",
+      "tags": [
+        "pastel"
+      ]
+    },
+    {
+      "name": "Powder blue",
+      "hex": "#c4d8f0",
+      "tags": [
+        "pastel"
+      ]
+    },
+    {
+      "name": "Lilac",
+      "hex": "#d8ccf0",
+      "tags": [
+        "pastel"
+      ]
+    },
+    {
+      "name": "Lavender gray",
+      "hex": "#d0c8d8",
+      "tags": [
+        "pastel"
+      ]
+    },
+    {
+      "name": "Blush",
+      "hex": "#f0c8c4",
+      "tags": [
+        "pastel"
+      ]
+    },
+    {
+      "name": "Pistachio",
+      "hex": "#d4e4bc",
+      "tags": [
+        "pastel"
+      ]
+    },
+    {
+      "name": "Cream",
+      "hex": "#f7f0e4",
+      "tags": [
+        "pastel"
+      ]
+    },
+    {
+      "name": "Fog lilac",
+      "hex": "#e8e4f0",
+      "tags": [
+        "pastel"
+      ]
+    }
+  ]
+}

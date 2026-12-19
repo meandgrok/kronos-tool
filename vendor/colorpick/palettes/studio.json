@@ -1,0 +1,134 @@
+{
+  "schema": "dcc-colorpick-palette.v1",
+  "id": "studio",
+  "name": "Studio",
+  "description": "An original stepped accent scale for UI work (not a third-party design system).",
+  "colors": [
+    {
+      "name": "Studio ink",
+      "hex": "#16181e",
+      "tags": [
+        "studio"
+      ]
+    },
+    {
+      "name": "Studio paper",
+      "hex": "#f5f4f0",
+      "tags": [
+        "studio"
+      ]
+    },
+    {
+      "name": "Blue 1",
+      "hex": "#d8e4ff",
+      "tags": [
+        "studio"
+      ]
+    },
+    {
+      "name": "Blue 2",
+      "hex": "#8aacff",
+      "tags": [
+        "studio"
+      ]
+    },
+    {
+      "name": "Blue 3",
+      "hex": "#3a5ad0",
+      "tags": [
+        "studio"
+      ]
+    },
+    {
+      "name": "Blue 4",
+      "hex": "#1e2e80",
+      "tags": [
+        "studio"
+      ]
+    },
+    {
+      "name": "Violet 1",
+      "hex": "#ead8ff",
+      "tags": [
+        "studio"
+      ]
+    },
+    {
+      "name": "Violet 2",
+      "hex": "#a070ff",
+      "tags": [
+        "studio"
+      ]
+    },
+    {
+      "name": "Violet 3",
+      "hex": "#5a28c8",
+      "tags": [
+        "studio"
+      ]
+    },
+    {
+      "name": "Teal 1",
+      "hex": "#c8f0ea",
+      "tags": [
+        "studio"
+      ]
+    },
+    {
+      "name": "Teal 2",
+      "hex": "#2aa8a0",
+      "tags": [
+        "studio"
+      ]
+    },
+    {
+      "name": "Teal 3",
+      "hex": "#146860",
+      "tags": [
+        "studio"
+      ]
+    },
+    {
+      "name": "Rose 1",
+      "hex": "#ffd4d8",
+      "tags": [
+        "studio"
+      ]
+    },
+    {
+      "name": "Rose 2",
+      "hex": "#e07a7a",
+      "tags": [
+        "studio"
+      ]
+    },
+    {
+      "name": "Rose 3",
+      "hex": "#a02830",
+      "tags": [
+        "studio"
+      ]
+    },
+    {
+      "name": "Lime 1",
+      "hex": "#d8f0c8",
+      "tags": [
+        "studio"
+      ]
+    },
+    {
+      "name": "Lime 2",
+      "hex": "#5aa83a",
+      "tags": [
+        "studio"
+      ]
+    },
+    {
+      "name": "Gold",
+      "hex": "#d4a018",
+      "tags": [
+        "studio"
+      ]
+    }
+  ]
+}

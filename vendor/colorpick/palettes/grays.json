@@ -1,0 +1,94 @@
+{
+  "schema": "dcc-colorpick-palette.v1",
+  "id": "grays",
+  "name": "Grays",
+  "description": "An original even gray ramp from ink to paper, plus two warm/cool tints.",
+  "colors": [
+    {
+      "name": "Ink",
+      "hex": "#0e0e10",
+      "tags": [
+        "gray"
+      ]
+    },
+    {
+      "name": "Lead",
+      "hex": "#1c1c20",
+      "tags": [
+        "gray"
+      ]
+    },
+    {
+      "name": "Charcoal",
+      "hex": "#2a2a30",
+      "tags": [
+        "gray"
+      ]
+    },
+    {
+      "name": "Graphite",
+      "hex": "#3e3e46",
+      "tags": [
+        "gray"
+      ]
+    },
+    {
+      "name": "Stone",
+      "hex": "#5a5a64",
+      "tags": [
+        "gray"
+      ]
+    },
+    {
+      "name": "Ash",
+      "hex": "#7a7a84",
+      "tags": [
+        "gray"
+      ]
+    },
+    {
+      "name": "Pewter",
+      "hex": "#9a9aa4",
+      "tags": [
+        "gray"
+      ]
+    },
+    {
+      "name": "Silver",
+      "hex": "#b8b8c0",
+      "tags": [
+        "gray"
+      ]
+    },
+    {
+      "name": "Fog",
+      "hex": "#d4d4da",
+      "tags": [
+        "gray"
+      ]
+    },
+    {
+      "name": "Paper",
+      "hex": "#f2f2f4",
+      "tags": [
+        "gray"
+      ]
+    },
+    {
+      "name": "Warm gray",
+      "hex": "#8a8278",
+      "tags": [
+        "gray",
+        "warm"
+      ]
+    },
+    {
+      "name": "Cool gray",
+      "hex": "#74808c",
+      "tags": [
+        "gray",
+        "cool"
+      ]
+    }
+  ]
+}

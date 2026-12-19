@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KRONOS</title>
+  <link rel="stylesheet" href="app.css?v=20261124-briefing" />
+  <!-- skinunify 20261119: one theme authority. Detective and Notebook are shelf skins now
+       (DETECTIVE.dsc, NOTEBOOK.dsc); skin.js and skins/detective.css are no longer loaded. -->
+  <script src="/skins/dsc-load.js?v=7" data-rom="kronos.abj" data-pick></script>
+  <link rel="stylesheet" href="/mypi/libs/colorpick/colorpick.css" />
+</head>
+<body>
+  <header class="abj-chrome dex-shell" data-deck-chrome data-deck-controls="min,max,close">
+    <span class="abj-spine dex-shell-spine" aria-hidden="true"></span>
+    <button type="button" class="abj-mark dex-shell-mark" data-deck-menu data-shell-stamp="CASE LOG" title="Menu"><span class="abj-title dex-shell-title">KRONOS</span></button>
+    <span class="abj-code dex-shell-code">kronos.abj</span>
+    <span class="abj-drag dex-shell-drag" data-deck-drag></span>
+    <span class="abj-washi dex-shell-tape" aria-hidden="true"></span>
+    <div data-deck-window-controls></div>
+  </header>
+  <header class="mast abj-mast">
+    <div class="when abj-when">
+      <button type="button" id="prev" class="nav-arrow abj-nav-arrow dex-btn" aria-label="Previous">‹</button>
+      <p id="when-label"></p>
+      <button type="button" id="next" class="nav-arrow abj-nav-arrow dex-btn" aria-label="Next">›</button>
+      <button type="button" id="today" class="today-btn abj-today-btn dex-btn">Today</button>
+    </div>
+    <p class="status abj-status" id="status"></p>
+  </header>
+
+  <nav class="views abj-views" id="views" aria-label="Views">
+    <div class="seg abj-seg dex-tabs">
+      <button type="button" data-view="day">Day</button>
+      <button type="button" data-view="week">Week</button>
+      <button type="button" data-view="month">Month</button>
+      <button type="button" data-view="year">Year</button>
+    </div>
+    <div class="seg abj-seg seg-quiet abj-seg-quiet dex-tabs">
+      <button type="button" data-view="lists">Lists</button>
+      <button type="button" data-view="categories">Categories</button>
+      <button type="button" data-view="trackers">Trackers</button>
+    </div>
+  </nav>
+
+  <main id="stage"></main>
+    <script src="/mypi/libs/colorpick/colorpick.js"></script>
+  <script src="/mypi/libs/colorpick/colorpick-bind.js"></script>
+  <script src="app.js?v=20261124-briefing"></script>
+</body>
+</html>

@@ -1,0 +1,120 @@
+{
+  "schema": "dcc-colorpick-palette.v1",
+  "id": "basics",
+  "name": "Basics",
+  "description": "Common named web colors for quick picks. Public-domain color names; ordinary hex values.",
+  "colors": [
+    {
+      "name": "Black",
+      "hex": "#000000",
+      "tags": [
+        "basic"
+      ]
+    },
+    {
+      "name": "White",
+      "hex": "#ffffff",
+      "tags": [
+        "basic"
+      ]
+    },
+    {
+      "name": "Red",
+      "hex": "#ff0000",
+      "tags": [
+        "basic"
+      ]
+    },
+    {
+      "name": "Green",
+      "hex": "#008000",
+      "tags": [
+        "basic"
+      ]
+    },
+    {
+      "name": "Blue",
+      "hex": "#0000ff",
+      "tags": [
+        "basic"
+      ]
+    },
+    {
+      "name": "Yellow",
+      "hex": "#ffff00",
+      "tags": [
+        "basic"
+      ]
+    },
+    {
+      "name": "Orange",
+      "hex": "#ffa500",
+      "tags": [
+        "basic"
+      ]
+    },
+    {
+      "name": "Purple",
+      "hex": "#800080",
+      "tags": [
+        "basic"
+      ]
+    },
+    {
+      "name": "Navy",
+      "hex": "#000080",
+      "tags": [
+        "basic"
+      ]
+    },
+    {
+      "name": "Teal",
+      "hex": "#008080",
+      "tags": [
+        "basic"
+      ]
+    },
+    {
+      "name": "Maroon",
+      "hex": "#800000",
+      "tags": [
+        "basic"
+      ]
+    },
+    {
+      "name": "Olive",
+      "hex": "#808000",
+      "tags": [
+        "basic"
+      ]
+    },
+    {
+      "name": "Silver",
+      "hex": "#c0c0c0",
+      "tags": [
+        "basic"
+      ]
+    },
+    {
+      "name": "Gray",
+      "hex": "#808080",
+      "tags": [
+        "basic"
+      ]
+    },
+    {
+      "name": "Aqua",
+      "hex": "#00ffff",
+      "tags": [
+        "basic"
+      ]
+    },
+    {
+      "name": "Fuchsia",
+      "hex": "#ff00ff",
+      "tags": [
+        "basic"
+      ]
+    }
+  ]
+}

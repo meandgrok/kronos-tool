@@ -1,0 +1,92 @@
+{
+  "schema": "dcc-colorpick-palette.v1",
+  "id": "retro",
+  "name": "Retro",
+  "description": "Original CRT-afternoon colors invented for this pack. Not a console or film palette.",
+  "colors": [
+    {
+      "name": "Night bezel",
+      "hex": "#1a1420",
+      "tags": [
+        "retro"
+      ]
+    },
+    {
+      "name": "Phosphor green",
+      "hex": "#5ee08a",
+      "tags": [
+        "retro"
+      ]
+    },
+    {
+      "name": "Amber terminal",
+      "hex": "#f0b44a",
+      "tags": [
+        "retro"
+      ]
+    },
+    {
+      "name": "Hot magenta",
+      "hex": "#e0469c",
+      "tags": [
+        "retro"
+      ]
+    },
+    {
+      "name": "Electric cyan",
+      "hex": "#3ad4e0",
+      "tags": [
+        "retro"
+      ]
+    },
+    {
+      "name": "Candy red",
+      "hex": "#e03a48",
+      "tags": [
+        "retro"
+      ]
+    },
+    {
+      "name": "Grape",
+      "hex": "#6a3cb8",
+      "tags": [
+        "retro"
+      ]
+    },
+    {
+      "name": "Sun visor",
+      "hex": "#f0d878",
+      "tags": [
+        "retro"
+      ]
+    },
+    {
+      "name": "Teal cabinet",
+      "hex": "#1c6a6e",
+      "tags": [
+        "retro"
+      ]
+    },
+    {
+      "name": "Denim",
+      "hex": "#3a5a9c",
+      "tags": [
+        "retro"
+      ]
+    },
+    {
+      "name": "Bubble gum",
+      "hex": "#f090b8",
+      "tags": [
+        "retro"
+      ]
+    },
+    {
+      "name": "Off-white scan",
+      "hex": "#e8e0d0",
+      "tags": [
+        "retro"
+      ]
+    }
+  ]
+}

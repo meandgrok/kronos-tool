@@ -1,0 +1,131 @@
+{
+  "schema": "kronos-abujo.v1",
+  "sku": "kronos.abj",
+  "lists": [
+    {
+      "id": "inbox",
+      "name": "Inbox",
+      "scope": "global"
+    },
+    {
+      "id": "today",
+      "name": "Today",
+      "scope": "daily"
+    },
+    {
+      "id": "repeats",
+      "name": "Repeats",
+      "scope": "global"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "demo0001",
+      "title": "Water the plants",
+      "list_id": "today",
+      "date": "2026-12-19",
+      "priority": "low",
+      "categories": [
+        "home"
+      ],
+      "done": true,
+      "done_on": "2026-12-19",
+      "created": "2026-12-19"
+    },
+    {
+      "id": "demo0002",
+      "title": "Plan the week",
+      "list_id": "today",
+      "date": "2026-12-19",
+      "priority": "medium",
+      "categories": [
+        "planning"
+      ],
+      "done": false,
+      "done_on": null,
+      "created": "2026-12-19",
+      "briefing": "Look over the calendar, pick the three things that matter most, and write them on today's page."
+    },
+    {
+      "id": "demo0003",
+      "title": "Grocery run",
+      "list_id": "today",
+      "date": "2026-12-20",
+      "priority": "none",
+      "categories": [
+        "kitchen"
+      ],
+      "done": false,
+      "done_on": null,
+      "created": "2026-12-19"
+    },
+    {
+      "id": "demo0004",
+      "title": "Stretch for five minutes",
+      "list_id": "repeats",
+      "date": "2026-12-19",
+      "priority": "low",
+      "categories": [
+        "repeat",
+        "health"
+      ],
+      "done": false,
+      "done_on": null,
+      "created": "2026-12-19",
+      "repeat": {
+        "every": "day",
+        "interval": 1,
+        "until": null,
+        "done_on": []
+      }
+    },
+    {
+      "id": "demo0005",
+      "title": "Learn to bake sourdough",
+      "list_id": "inbox",
+      "date": null,
+      "priority": "low",
+      "categories": [
+        "someday"
+      ],
+      "done": false,
+      "done_on": null,
+      "created": "2026-12-19"
+    },
+    {
+      "id": "demo0006",
+      "title": "Return library books",
+      "list_id": "inbox",
+      "date": null,
+      "priority": "none",
+      "categories": [],
+      "done": false,
+      "done_on": null,
+      "created": "2026-12-19"
+    }
+  ],
+  "trackers": [
+    {
+      "id": "demotrk1",
+      "name": "Water",
+      "goal": "Drink water through the day",
+      "month": "2026-12",
+      "marks": [
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-18"
+      ]
+    },
+    {
+      "id": "demotrk2",
+      "name": "Walk",
+      "goal": "Outside before noon",
+      "month": "2026-12",
+      "marks": [
+        "2026-12-16",
+        "2026-12-18"
+      ]
+    }
+  ],
+  "tag_colors": {}
+}

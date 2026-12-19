@@ -1,0 +1,339 @@
+/* ABUJO · DETECTIVE LOG BOOK skin 20261112.
+ * Additive only: every rule sits under html[data-abj-skin="detective"], so the original
+ * notebook look (app.css) is untouched when this skin is off.
+ * Aged index stock, ruled + graph pages, typewriter heads, manila tabs, CSS rubber stamps.
+ * Pure CSS: no images, no web fonts (local/system stacks only). */
+
+html[data-abj-skin="detective"] {
+  --desk: #9d8462;
+  --paper: #f3ead5;
+  --dot: #c9bb9c;
+  --ink: #1c2433;
+  --ink-soft: #34405a;
+  --muted: #7b6d58;
+  --faint: #b2a487;
+  --rule: #d9ccb0;
+  --today: #ead39a;
+  --high: #a1352a;
+  --med: #96672c;
+  --low: #4e6a55;
+  --brass: #a1352a;
+  --det-red: #a1352a;
+  --det-red-soft: #a1352a33;
+  --det-manila: #e6d09c;
+  --det-manila-hi: #efdfb6;
+  --det-kraft: #8a6a45;
+  --det-blue: #7f9bb666;
+  --det-blue-soft: #7f9bb633;
+  --det-margin: #c4685e66;
+  --type: "Courier Prime", "American Typewriter", "Courier New", Courier, "Nimbus Mono PS", "Liberation Mono", monospace;
+  --script: var(--type);
+  --sans: var(--type);
+}
+
+/* desk: kraft paper with faint fibres */
+html[data-abj-skin="detective"] body {
+  background-color: var(--desk);
+  background-image:
+    repeating-linear-gradient(83deg, #ffffff08 0 1px, transparent 1px 7px),
+    repeating-linear-gradient(-71deg, #00000009 0 1px, transparent 1px 11px),
+    radial-gradient(ellipse at 30% 0%, #ffffff1a, transparent 60%);
+}
+html[data-abj-skin="detective"] .house,
+html[data-abj-skin="detective"] .status,
+html[data-abj-skin="detective"] .kicker,
+html[data-abj-skin="detective"] .fld-label,
+html[data-abj-skin="detective"] .label-text,
+html[data-abj-skin="detective"] .wd,
+html[data-abj-skin="detective"] .count,
+html[data-abj-skin="detective"] .face-date,
+html[data-abj-skin="detective"] .pri-word,
+html[data-abj-skin="detective"] .title-sub,
+html[data-abj-skin="detective"] .box-label,
+html[data-abj-skin="detective"] .mc-head,
+html[data-abj-skin="detective"] .wk-wd {
+  font-family: var(--type); letter-spacing: 0.16em; font-weight: 700;
+}
+
+/* ── chrome: a manila case-file band ── */
+html[data-abj-skin="detective"] .abj-chrome {
+  background: linear-gradient(180deg, var(--det-manila-hi), var(--det-manila));
+  border-color: var(--ink); box-shadow: 0 1px 0 #00000026, 0 3px 8px #2a1d0e26;
+}
+html[data-abj-skin="detective"] .abj-spine {
+  background: repeating-linear-gradient(to bottom, transparent 0 5px, var(--det-red) 5px 6px) center / 1px 100% no-repeat, var(--det-kraft);
+}
+html[data-abj-skin="detective"] .abj-title {
+  font: 700 15px/1 var(--type); letter-spacing: 0.32em; top: 0;
+}
+html[data-abj-skin="detective"] .abj-mark::after {
+  content: "CASE LOG"; margin-left: 8px; padding: 1px 5px 0; position: relative; top: -2px;
+  font: 700 8px/1.2 var(--type); letter-spacing: 0.24em; color: var(--det-red);
+  border: 1.25px solid var(--det-red); border-radius: 2px; display: inline-block; transform: rotate(-3deg); opacity: 0.85;
+}
+html[data-abj-skin="detective"] .abj-code { font-family: var(--type); border-color: var(--det-kraft); color: var(--det-kraft); }
+html[data-abj-skin="detective"] .abj-washi {
+  /* a strip of masking tape */
+  background: linear-gradient(90deg, #00000008, transparent 20%, transparent 80%, #00000008), #e9dcb8d9;
+  box-shadow: 0 0 0 0.5px #c8b78f; opacity: 0.95; transform: rotate(-3deg);
+  clip-path: polygon(2% 0, 98% 6%, 100% 50%, 97% 100%, 3% 94%, 0 50%);
+}
+html[data-abj-skin="detective"] .abj-chrome [data-deck-window-controls] .dh-cap-btn:hover { background: var(--det-manila-hi); }
+
+/* ── masthead + view tabs (manila folder tabs) ── */
+html[data-abj-skin="detective"] #when-label { font: 700 15px var(--type); letter-spacing: 0.08em; text-transform: uppercase; }
+html[data-abj-skin="detective"] .nav-arrow,
+html[data-abj-skin="detective"] .today-btn { background: var(--det-manila-hi); }
+html[data-abj-skin="detective"] .nav-arrow:hover,
+html[data-abj-skin="detective"] .today-btn:hover { background: var(--det-manila); }
+html[data-abj-skin="detective"] .views { box-shadow: inset 0 -1.25px 0 #1c243399; padding-bottom: 0; margin-bottom: 12px; }
+html[data-abj-skin="detective"] .seg { gap: 3px; align-items: flex-end; }
+html[data-abj-skin="detective"] .seg button {
+  font-family: var(--type); letter-spacing: 0.16em; font-weight: 700; color: #3b2e1f;
+  background: #d9c18acc; border: 1.25px solid #1c243366; border-bottom: 0; border-radius: 7px 7px 0 0; padding: 4px 13px 3px;
+}
+html[data-abj-skin="detective"] .seg button:hover { background: var(--det-manila-hi); color: var(--ink); }
+html[data-abj-skin="detective"] .seg button[aria-current="true"] {
+  background: var(--det-manila-hi); border-color: var(--ink); color: var(--ink); padding-bottom: 5px; margin-bottom: -1px;
+}
+html[data-abj-skin="detective"] .seg-quiet button { background: #cbb48acc; }
+
+/* ── paper: aged index stock. left = graph (case notes), right = ruled log ── */
+html[data-abj-skin="detective"] .page,
+html[data-abj-skin="detective"] .bujo.page,
+html[data-abj-skin="detective"] #stage > .tasks,
+html[data-abj-skin="detective"] .stage-main > .tasks,
+html[data-abj-skin="detective"] .tracker {
+  background-color: var(--paper);
+  background-image:
+    linear-gradient(90deg, transparent 9px, var(--det-margin) 9px 10px, transparent 10px 12px, var(--det-margin) 12px 13px, transparent 13px),
+    repeating-linear-gradient(to bottom, transparent 0 21px, var(--det-blue) 21px 22px);
+  background-size: auto; background-position: 0 6px;
+}
+html[data-abj-skin="detective"] .bujo .page-left,
+html[data-abj-skin="detective"] .bujo.page.month-page {
+  background-image:
+    radial-gradient(ellipse at 100% 100%, #a8875022, transparent 45%),
+    linear-gradient(var(--det-blue-soft) 1px, transparent 1px),
+    linear-gradient(90deg, var(--det-blue-soft) 1px, transparent 1px);
+  background-size: auto, 14px 14px, 14px 14px;
+  background-position: 0 0, 6px 6px, 6px 6px;
+}
+html[data-abj-skin="detective"] .bujo .page-right {
+  background-image:
+    radial-gradient(ellipse at 0% 0%, #a8875018, transparent 40%),
+    linear-gradient(90deg, transparent 9px, var(--det-margin) 9px 10px, transparent 10px 12px, var(--det-margin) 12px 13px, transparent 13px),
+    repeating-linear-gradient(to bottom, transparent 0 21px, var(--det-blue) 21px 22px);
+  background-position: 0 0, 0 0, 0 8px;
+}
+html[data-abj-skin="detective"] .bujo { box-shadow: 0 1px 0 #6b543a, 0 10px 26px #1e140a40; }
+html[data-abj-skin="detective"] .bujo .page-left { border-right-color: #b9a47c; }
+html[data-abj-skin="detective"] .bujo .page,
+html[data-abj-skin="detective"] .bujo.page { position: relative; }
+
+/* paperclip on the day + week spreads (top-left page) */
+html[data-abj-skin="detective"] .bujo .page-left::before {
+  content: ""; position: absolute; z-index: 2; top: -9px; left: 26px; width: 11px; height: 34px; pointer-events: none;
+  border: 1.6px solid #6f7884; border-radius: 6px; border-bottom-color: #8b939d;
+  box-shadow: inset 0 0 0 2px transparent, 1px 1px 1px #00000022;
+}
+html[data-abj-skin="detective"] .bujo .page-left::after {
+  content: ""; position: absolute; z-index: 2; top: -3px; left: 29px; width: 5px; height: 24px; pointer-events: none;
+  border: 1.4px solid #6f7884; border-top: 0; border-radius: 0 0 4px 4px;
+}
+
+/* OPEN / FILED stamp on the day log: FILED once every entry on the page is ticked */
+html[data-abj-skin="detective"] .spread-day .page-right:has(.face)::after {
+  content: "OPEN"; position: absolute; z-index: 1; top: 4px; right: 12px; pointer-events: none;
+  padding: 2px 8px 1px; font: 700 13px/1.2 var(--type); letter-spacing: 0.3em; color: var(--det-red);
+  border: 2px solid var(--det-red); border-radius: 3px; transform: rotate(-8deg); opacity: 0.55;
+  box-shadow: inset 0 0 0 1px #f3ead5, inset 0 0 0 2.25px #a1352a88;
+}
+html[data-abj-skin="detective"] .spread-day .page-right:has(.face):not(:has(.face:not(.done)))::after { content: "FILED"; opacity: 0.7; }
+
+/* ── title block: LOG ENTRY header + typed day ── */
+html[data-abj-skin="detective"] .title-words::before {
+  content: "BIG CASE DETECTIVE AGENCY \00B7  LOG ENTRY"; display: block; margin-bottom: 6px;
+  font: 700 8.5px/1 var(--type); letter-spacing: 0.24em; color: var(--det-red);
+}
+html[data-abj-skin="detective"] .script-title {
+  font: 700 30px/1.05 var(--type); letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink);
+  text-shadow: 0.4px 0 0 #1c243399, -0.3px 0.2px 0 #1c243355;
+}
+html[data-abj-skin="detective"] .title-sub::before { content: "CASE NO. "; color: var(--det-red); }
+html[data-abj-skin="detective"] .month-head .title-sub::before { content: "CASE YEAR "; }
+html[data-abj-skin="detective"] .minical { font-family: var(--type); }
+html[data-abj-skin="detective"] .mc-day.in-week { background: #ead39a88; }
+html[data-abj-skin="detective"] .mc-day.is-today { outline-color: var(--det-red); }
+
+/* ── boxes = index cards with a manila tab ── */
+html[data-abj-skin="detective"] .box {
+  border: 1px solid #1c2433cc; border-radius: 1px;
+  background: linear-gradient(#fbf6e9e6, #f6eedbe6);
+  box-shadow: 1px 1px 0 #d5c6a6, 0 2px 6px #3a2a1214;
+}
+html[data-abj-skin="detective"] .box > .box-label { margin: -22px 0 8px -1px; line-height: 1; }
+html[data-abj-skin="detective"] .box > .box-label .label-text {
+  padding: 4px 10px 3px; font-size: 8.5px; letter-spacing: 0.2em; color: #2d2416;
+}
+html[data-abj-skin="detective"] .box > .box-label .label-text::before {
+  left: 0; right: 0; top: 0; bottom: 0; transform: none; opacity: 1; border-radius: 5px 5px 0 0;
+  background: linear-gradient(180deg, var(--det-manila-hi), var(--det-manila)) !important;
+  border: 1px solid #1c2433cc; border-bottom: 0;
+}
+html[data-abj-skin="detective"] .bujo .page { gap: 22px; padding-top: 30px; }
+html[data-abj-skin="detective"] .box-grid { row-gap: 24px; }
+html[data-abj-skin="detective"] .label-text::before { background: #ead39a99; transform: rotate(-0.5deg); }
+html[data-abj-skin="detective"] .box-note,
+html[data-abj-skin="detective"] .box-blank { color: var(--muted); font-style: italic; }
+
+/* tally: CASES CLOSED */
+html[data-abj-skin="detective"] .tally .box-label .label-text { font-size: 0; }
+html[data-abj-skin="detective"] .tally .box-label .label-text::after { content: "CASES CLOSED"; font-size: 8.5px; }
+html[data-abj-skin="detective"] .tally-num { font: 700 26px/1.1 var(--type); letter-spacing: 0.06em; }
+html[data-abj-skin="detective"] .tally-dots { color: var(--det-red); letter-spacing: 4px; }
+
+/* day / week cells */
+html[data-abj-skin="detective"] .daynum { font: 700 16px/1 var(--type); }
+html[data-abj-skin="detective"] .daybox.is-today .daynum,
+html[data-abj-skin="detective"] .wk-half.is-today .daynum,
+html[data-abj-skin="detective"] .cell.today .num {
+  background: none; color: var(--det-red); box-shadow: 0 0 0 1.25px var(--det-red); border-radius: 50%; padding: 2px 5px;
+}
+html[data-abj-skin="detective"] .daybox-head .label-text::before { background: #ead39a88 !important; }
+
+/* ── entries: ink lines, tiny dot bullets ── */
+html[data-abj-skin="detective"] .face { border-bottom: 1px dotted #1c24331f; }
+html[data-abj-skin="detective"] .face-title { font-size: 14px; }
+html[data-abj-skin="detective"] .face.is-open .face-title { background: linear-gradient(transparent 55%, #ead39acc 55%); }
+html[data-abj-skin="detective"] .face.done .face-title { color: #9a8d74; text-decoration-color: var(--det-red); text-decoration-thickness: 1px; }
+html[data-abj-skin="detective"] .pill { font-family: var(--type); font-size: 9.5px; border-radius: 2px; padding: 0 5px; letter-spacing: 0.06em; }
+html[data-abj-skin="detective"] input[type="checkbox"] { border-color: var(--ink); background: #fbf6e9; }
+html[data-abj-skin="detective"] input[type="checkbox"]:hover { background: var(--det-manila); }
+html[data-abj-skin="detective"] input[type="checkbox"]:checked::after { border-color: var(--det-red); }
+
+/* Case tags (tags: three, soft-chore, must). Display only; text/tags/ids are never changed.
+   Full case-entry look on the day page and in Lists; a compact one-line look in week boxes. */
+html[data-abj-skin="detective"] .face:is([data-tags~="three"], [data-tags~="soft-chore"], [data-tags~="must"]) { position: relative; }
+html[data-abj-skin="detective"] .face[data-tags~="three"] { background: linear-gradient(90deg, #e6d09c66, #e6d09c22 70%, transparent); border-left: 2px solid var(--det-kraft); }
+html[data-abj-skin="detective"] .face[data-tags~="must"] { border-left: 2px double var(--det-red); background: linear-gradient(90deg, #a1352a12, transparent 70%); }
+html[data-abj-skin="detective"] .face[data-tags~="soft-chore"] { border-left: 1px dashed var(--det-kraft); }
+html[data-abj-skin="detective"] .face.lite:is([data-tags~="three"], [data-tags~="soft-chore"], [data-tags~="must"]) { padding-left: 5px; }
+/* compact (week etc.): one line, case name typed, action in ink */
+html[data-abj-skin="detective"] .face-title.is-case .case-name { font: 700 11px/1.3 var(--type); letter-spacing: 0; color: var(--ink); }
+html[data-abj-skin="detective"] .face-title.is-case .case-act { font: 13px/1.3 var(--hand); color: var(--ink-soft); }
+html[data-abj-skin="detective"] .face.done .face-title.is-case .case-name,
+html[data-abj-skin="detective"] .face.done .face-title.is-case .case-act { color: #9a8d74; }
+
+/* full entries: day page + Lists */
+html[data-abj-skin="detective"] :is(.spread-day, #stage .tasks) .face:is([data-tags~="three"], [data-tags~="soft-chore"], [data-tags~="must"]) { align-items: flex-start; padding: 5px 4px 5px 6px; margin: 2px 0; }
+html[data-abj-skin="detective"] :is(.spread-day, #stage .tasks) .face:is([data-tags~="three"], [data-tags~="soft-chore"], [data-tags~="must"]) input[type="checkbox"] { margin-top: 13px; }
+html[data-abj-skin="detective"] :is(.spread-day, #stage .tasks) .face:is([data-tags~="three"], [data-tags~="soft-chore"], [data-tags~="must"]) .face-title { display: flex; flex-direction: column; gap: 1px; white-space: normal; }
+html[data-abj-skin="detective"] :is(.spread-day, #stage .tasks) .face:is([data-tags~="three"], [data-tags~="soft-chore"], [data-tags~="must"]) .face-title::before { font: 700 7.5px/1.3 var(--type); letter-spacing: 0.24em; color: var(--det-red); text-decoration: none; }
+html[data-abj-skin="detective"] :is(.spread-day, #stage .tasks) .face:is([data-tags~="three"], [data-tags~="soft-chore"], [data-tags~="must"]) .face-title.is-case .case-name { font-size: 12.5px; white-space: normal; }
+html[data-abj-skin="detective"] :is(.spread-day, #stage .tasks) .face:is([data-tags~="three"], [data-tags~="soft-chore"], [data-tags~="must"]) .face-title.is-case .case-act { white-space: normal; }
+html[data-abj-skin="detective"] :is(.spread-day, #stage .tasks) .face[data-tags~="three"] .face-title::before { content: "CASE FILE"; }
+html[data-abj-skin="detective"] :is(.spread-day, #stage .tasks) .face[data-tags~="must"] .face-title::before { content: "\25F7  ON THE CLOCK"; }
+html[data-abj-skin="detective"] :is(.spread-day, #stage .tasks) .face[data-tags~="soft-chore"] { padding-top: 3px; padding-bottom: 3px; }
+html[data-abj-skin="detective"] :is(.spread-day, #stage .tasks) .face[data-tags~="soft-chore"] .face-title { font-size: 12.5px; color: var(--ink-soft); }
+html[data-abj-skin="detective"] :is(.spread-day, #stage .tasks) .face[data-tags~="soft-chore"] .face-title::before { content: "SIDE JOB"; color: var(--det-kraft); }
+html[data-abj-skin="detective"] :is(.spread-day, #stage .tasks) .face[data-tags~="soft-chore"] input[type="checkbox"] { margin-top: 11px; }
+html[data-abj-skin="detective"] :is(.spread-day, #stage .tasks) .face[data-tags~="soft-chore"] .face-title.is-case .case-name { font-size: 11.5px; }
+/* done: strike the words, not the little case label */
+html[data-abj-skin="detective"] :is(.spread-day, #stage .tasks) .face:is([data-tags~="three"], [data-tags~="soft-chore"], [data-tags~="must"]).done .face-title.is-case { text-decoration: none; }
+html[data-abj-skin="detective"] :is(.spread-day, #stage .tasks) .face:is([data-tags~="three"], [data-tags~="soft-chore"], [data-tags~="must"]).done .face-title.is-case .case-name,
+html[data-abj-skin="detective"] :is(.spread-day, #stage .tasks) .face:is([data-tags~="three"], [data-tags~="soft-chore"], [data-tags~="must"]).done .face-title.is-case .case-act { text-decoration: line-through; text-decoration-color: var(--det-red); text-decoration-thickness: 1px; }
+html[data-abj-skin="detective"] :is(.spread-day, #stage .tasks) .face:is([data-tags~="three"], [data-tags~="soft-chore"], [data-tags~="must"]).done .face-title::before { color: #a1352a88; }
+/* OPEN -> CLOSEhtml[data-abj-skin="detective"] / FILEhtml[data-abj-skin="detective"] stamp */
+html[data-abj-skin="detective"] :is(.spread-day, #stage .tasks) .face:is([data-tags~="three"], [data-tags~="soft-chore"], [data-tags~="must"])::after {
+  content: "OPEN"; flex: none; align-self: center; padding: 1px 4px 0;
+  font: 700 7.5px/1.3 var(--type); letter-spacing: 0.22em; color: var(--det-red);
+  border: 1.25px solid var(--det-red); border-radius: 2px; transform: rotate(-6deg); opacity: 0.6;
+}
+html[data-abj-skin="detective"] :is(.spread-day, #stage .tasks) .face[data-tags~="three"].done::after,
+html[data-abj-skin="detective"] :is(.spread-day, #stage .tasks) .face[data-tags~="must"].done::after { content: "CLOSED"; opacity: 0.8; transform: rotate(4deg); }
+html[data-abj-skin="detective"] :is(.spread-day, #stage .tasks) .face[data-tags~="soft-chore"].done::after { content: "FILED"; opacity: 0.8; transform: rotate(4deg); }
+
+/* month lines for case-tagged entries */
+html[data-abj-skin="detective"] .mline[data-tags~="three"] .bullet { border-radius: 1px; background: var(--det-manila); }
+html[data-abj-skin="detective"] .mline[data-tags~="must"] .bullet { border-color: var(--det-red) !important; }
+
+/* ── Case of the day (only rendered under this skin; hides itself without a picture) ── */
+html[data-abj-skin="detective"] .case-of-day { padding: 10px 10px 8px; transform: rotate(-0.6deg); }
+html[data-abj-skin="detective"] .case-exhibit { max-width: 280px; }
+html[data-abj-skin="detective"] .case-exhibit { margin: 0; position: relative; }
+html[data-abj-skin="detective"] .case-exhibit img {
+  display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border: 5px solid #fbf8f0; outline: 1px solid #1c243344;
+  box-shadow: 0 2px 6px #2a1d0e33; filter: sepia(0.18) contrast(1.02);
+}
+html[data-abj-skin="detective"] .case-exhibit::before {
+  /* tape over the photo corner */
+  content: ""; position: absolute; z-index: 1; top: -6px; right: 18px; width: 54px; height: 13px; transform: rotate(6deg);
+  background: #e9dcb8d9; box-shadow: 0 0 0 0.5px #c8b78f;
+}
+html[data-abj-skin="detective"] .case-slot {
+  margin-top: 6px; font: 700 8.5px/1.3 var(--type); letter-spacing: 0.2em; text-transform: uppercase; color: var(--muted);
+}
+
+/* ── composer, drawer, forms ── */
+html[data-abj-skin="detective"] input:not([type="checkbox"]),
+html[data-abj-skin="detective"] select { background: #fbf8f0; font-family: var(--type); font-size: 12.5px; }
+html[data-abj-skin="detective"] input:focus,
+html[data-abj-skin="detective"] select:focus { box-shadow: 0 0 0 3px #ead39a; }
+html[data-abj-skin="detective"] .add-open:hover { color: var(--det-red); }
+html[data-abj-skin="detective"] .ghost:hover { background: var(--det-manila-hi); }
+html[data-abj-skin="detective"] .solid { background: var(--ink); }
+html[data-abj-skin="detective"] .drawer {
+  background-color: var(--paper);
+  background-image: repeating-linear-gradient(to bottom, transparent 0 21px, var(--det-blue) 21px 22px);
+  background-size: auto; box-shadow: 0 12px 30px #1e140a40;
+}
+html[data-abj-skin="detective"] .drawer::before { background: #e9dcb8; opacity: 0.9; }
+html[data-abj-skin="detective"] .drawer-head .kicker::before { content: "LOG ENTRY \00B7  "; color: var(--det-red); }
+html[data-abj-skin="detective"] .drawer-scrim { background: #1c243320; }
+
+/* ── month + year: index cards / case folders ── */
+html[data-abj-skin="detective"] .cell { border-width: 1px; border-radius: 1px; background: #fbf6e9cc; }
+html[data-abj-skin="detective"] .cell.blank { background: transparent; border-color: #b2a48788; }
+html[data-abj-skin="detective"] .cell .num { font: 700 13px var(--type); }
+html[data-abj-skin="detective"] .mline { font-size: 11px; }
+html[data-abj-skin="detective"] .month-card {
+  border-width: 1px; border-radius: 2px 8px 2px 2px; background: linear-gradient(180deg, var(--det-manila-hi), var(--det-manila));
+  box-shadow: 1px 1px 0 #b39b6a;
+}
+html[data-abj-skin="detective"] .month-card:hover { background: var(--det-manila-hi); }
+html[data-abj-skin="detective"] .month-card strong { font: 700 15px var(--type); letter-spacing: 0.14em; text-transform: uppercase; }
+html[data-abj-skin="detective"] .month-card span { font-family: var(--type); font-size: 11px; }
+
+/* ── lists / categories / trackers ── */
+html[data-abj-skin="detective"] #stage > h2,
+html[data-abj-skin="detective"] .stage-main > h2 { font: 700 18px var(--type); letter-spacing: 0.18em; text-transform: uppercase; }
+html[data-abj-skin="detective"] .list-picks button,
+html[data-abj-skin="detective"] .chip-pair button {
+  background: #d9c18acc; border-radius: 6px 6px 1px 1px; font: 700 11px var(--type); letter-spacing: 0.08em;
+}
+html[data-abj-skin="detective"] .list-picks button[aria-pressed="true"],
+html[data-abj-skin="detective"] .chip-pair button[aria-pressed="true"] { background: var(--det-manila-hi); box-shadow: inset 0 -2px 0 var(--det-red); }
+html[data-abj-skin="detective"] .list-tools,
+html[data-abj-skin="detective"] .row-form,
+html[data-abj-skin="detective"] #stage > .composer-wrap,
+html[data-abj-skin="detective"] .composer-modal .composer { background: #fbf6e9; border-width: 1px; border-radius: 1px; }
+html[data-abj-skin="detective"] .add-side { background: var(--det-manila); border-color: var(--ink); box-shadow: 1px 2px 0 #00000022; }
+html[data-abj-skin="detective"] .add-side:hover { background: var(--det-manila-hi); color: var(--det-red); }
+html[data-abj-skin="detective"] .add-side-label { font-family: var(--type); }
+html[data-abj-skin="detective"] .track-mini { background: #fbf6e9aa; }
+html[data-abj-skin="detective"] .track-mini-count { font-family: var(--type); }
+html[data-abj-skin="detective"] .composer-modal .composer {
+  background-color: var(--paper);
+  background-image: repeating-linear-gradient(to bottom, transparent 0 21px, var(--det-blue) 21px 22px);
+  background-size: auto; box-shadow: 0 12px 30px #1e140a40;
+}
+html[data-abj-skin="detective"] .composer-modal .kicker::before { content: "NEW ENTRY \00B7  "; color: var(--det-red); }
+html[data-abj-skin="detective"] .row-form button[type="submit"] { background: var(--ink); }
+html[data-abj-skin="detective"] .empty { border-color: var(--det-kraft); color: var(--muted); font-style: italic; }
+html[data-abj-skin="detective"] .mark { border-width: 1px; border-radius: 1px; background: #fbf6e9aa; }
+html[data-abj-skin="detective"] .mark .num { font: 700 12px var(--type); }
+html[data-abj-skin="detective"] .mark.on { background: var(--ink); }
+html[data-abj-skin="detective"] .mark.today { box-shadow: 0 0 0 2px var(--det-red-soft); }
+html[data-abj-skin="detective"] .hb-dot.on { background: var(--ink); }
+html[data-abj-skin="detective"] .hb-dot.is-today { box-shadow: 0 0 0 3px #ead39a; }

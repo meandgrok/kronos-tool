@@ -1,0 +1,15 @@
+{
+  "title": "KRONOS",
+  "sku": "kronos.abj",
+  "id": "abujo",
+  "profile": "desk",
+  "width": 960,
+  "height": 700,
+  "debug": false,
+  "rom_dir": "rom",
+  "port": 43350,
+  "description": "A paper day book. Daily and global lists, a calendar, and a monthly goal tracker.",
+  "producer_id": "kronos",
+  "producer": "KRONOS",
+  "producer_chip": "kronos"
+}
